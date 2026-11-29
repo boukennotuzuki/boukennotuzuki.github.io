@@ -49,8 +49,15 @@
     .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
     .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.5rem}
     .card h3{margin-top:0}
-    .menu-placeholder{padding:2rem;border:1px dashed #cfc6b8;border-radius:18px;background:#fff;text-align:center}
-    .menu-placeholder strong{display:block;font-size:1.15rem;margin-bottom:.5rem}
+    .menu-groups{display:grid;gap:2rem}
+    .menu-group{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.5rem}
+    .menu-group-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1rem}
+    .menu-group h3{font-size:1.35rem;margin:0}
+    .menu-time{color:var(--accent);font-weight:800}
+    .menu-images{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+    .menu-images figure{margin:0;border-radius:12px;overflow:hidden;background:#f3f0e9}
+    .menu-images img{display:block;width:100%;height:auto;object-fit:contain}
+    .menu-note{color:var(--muted);font-size:.9rem;margin:.8rem 0 0}
     .info{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
     .info-box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.5rem}
     dl{margin:0}
@@ -80,7 +87,7 @@
     "@type":"Restaurant",
     "name":"冒険のつづき",
     "telephone":"+81-564-73-4200",
-    "url":"https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/",
+    "url":"https://boukennotuzuki.github.io/",
     "sameAs":["https://www.instagram.com/boukennotuzuki_okazaki/"],
     "address":{
       "@type":"PostalAddress",
@@ -152,9 +159,38 @@
       <div class="wrap">
         <h2 class="section-title">メニュー</h2>
         <p class="section-sub">Menu</p>
-        <div class="menu-placeholder">
-          <strong>メニュー準備中</strong>
-          <span>メニューが決まり次第、こちらに掲載します。</span>
+        <div class="menu-groups">
+          <article class="menu-group">
+            <div class="menu-group-head">
+              <h3>フードメニュー</h3>
+              <span class="menu-time">ALL TIME</span>
+            </div>
+            <div class="menu-images">
+              <figure><img src="フードメニュー1.jpg" alt="フードメニュー 1" loading="lazy"></figure>
+              <figure><img src="フードメニュー2.jpg" alt="フードメニュー 2" loading="lazy"></figure>
+              <figure><img src="フードメニュー3.jpg" alt="フードメニュー 3" loading="lazy"></figure>
+            </div>
+          </article>
+
+          <article class="menu-group">
+            <div class="menu-group-head">
+              <h3>カフェメニュー</h3>
+              <span class="menu-time">16:00～18:00</span>
+            </div>
+            <div class="menu-images">
+              <figure><img src="カフェメニュー.jpg" alt="カフェメニュー" loading="lazy"></figure>
+            </div>
+          </article>
+
+          <article class="menu-group">
+            <div class="menu-group-head">
+              <h3>バーメニュー</h3>
+              <span class="menu-time">18:00～24:00</span>
+            </div>
+            <div class="menu-images">
+              <figure><img src="バーメニュー.jpg" alt="バーメニュー" loading="lazy"></figure>
+            </div>
+          </article>
         </div>
       </div>
     </section>
